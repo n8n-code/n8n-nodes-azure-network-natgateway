@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureNetworkNatgateway",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-network-natgateway"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-network-natgateway?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
